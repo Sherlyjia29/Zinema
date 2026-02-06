@@ -1,0 +1,69 @@
+.auth {
+    width: 350px;
+    margin: 80px auto;
+    margin-top: 80px;
+    background: #00011f;
+    padding:30px;
+    border-radius: 25px;
+}
+
+.auth-form{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 100%;
+}
+
+.auth-header{
+   color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.email-header{
+    font-size: 15px;
+    font-weight:bold;
+    color: white;
+}
+
+.password-header{
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight:bold;
+    color: white;
+}
+
+.email{
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.password{
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.auth-button{
+    margin-top: 15px;
+}
+
+.account{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+}
+
+.auth-errorbox{
+    height: 20px;
+    width: 100%;
+}
+
+.auth-error{
+    font-size: 12px;
+    color: red;
+    margin-top: 5px;
+}
